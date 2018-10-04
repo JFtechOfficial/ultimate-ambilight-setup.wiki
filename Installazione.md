@@ -2,8 +2,8 @@
 
 :arrow_forward: [Google Assistant](Google-Assistant)
 
-:arrow_forward: [Android as remote](Android-as-remote)
+:arrow_forward: [Android come telecomando](Android-come-telecomando)
 
-:arrow_forward: [Kodi Addon](Kodi-Addon)
+:arrow_forward: [Addon Kodi](Addon-Kodi)
 
 :arrow_forward: [Fan](Fan)
