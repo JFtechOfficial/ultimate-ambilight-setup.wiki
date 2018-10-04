@@ -1,5 +1,9 @@
-[Pulsanti](Pulsanti)
-[Google Assistant](Google-Assistant)
-[Android as remote](Android-as-remote)
-[Kodi Addon](Kodi-Addon)
-[Fan](Fan)
+:arrow_forward: [Pulsanti](Pulsanti)
+
+:arrow_forward: [Google Assistant](Google-Assistant)
+
+:arrow_forward: [Android as remote](Android-as-remote)
+
+:arrow_forward: [Kodi Addon](Kodi-Addon)
+
+:arrow_forward: [Fan](Fan)
