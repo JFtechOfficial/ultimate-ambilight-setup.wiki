@@ -1,1 +1,5 @@
 [Pulsanti](Pulsanti)
+[Google Assistant](Google-Assistant)
+[Android as remote](Android-as-remote)
+[Kodi Addon](Kodi-Addon)
+[Fan](Fan)
