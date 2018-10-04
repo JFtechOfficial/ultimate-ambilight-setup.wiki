@@ -1,1 +1,1 @@
-[Lista della Spesa]()
+[Lista della Spesa](Lista-della-Spesa)
