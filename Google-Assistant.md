@@ -1,3 +1,4 @@
+Il supporto a Google Assistant permette di interagire con l'assistente vocale per mandare comandi a Hyperion (es. "*Ok Google, effetto Snake*")
 ## Adafruit IO
 Per prima cosa è necessario creare un account su <https://io.adafruit.com/>. Questo sito permette di creare un broker MQTT online che verrà usato per lo scambio di messaggi tra Google Assistant e il Raspberry Pi, senza dover aprire porte del proprio router. A questo punto è necessario creare 3 nuovi feeds:
 * un feed per lo scambio di messaggi riguardanti gli effetti da applicare
