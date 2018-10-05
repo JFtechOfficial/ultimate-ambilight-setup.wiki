@@ -1,7 +1,7 @@
 ## Hardware
 Per il pulsante di accensione/spegnimento è OBBLIGATORIO utilizzare il pin 3 (BCM)
 Per gli altri bottoni consiglio un pin tra questi: [17, 27, 22, 23, 24, 25, 5, 6, 16, 26] (BCM).
-pulsantiera stampata in 3D <link>
+Il supporto pulsantiera stampata in 3D lo potete trovare [qui]()
 
 ## Software
 Ora è necessario configurare la parte software della pulsantiera. Questa procedura può essere eseguita durante l'esecuzione dello script di installazione dell'**Ultimate Ambilight Setup**, oppure scrivendo sul file `buttons.json` a mano:
@@ -49,7 +49,7 @@ C'è la possibilità aggiungere quanti pulsanti si vuole semplicemente aggiungen
 ```json
 "priority" : 100
 ```
-priorità dei pulsanti (parametro ignorato dal pulsante a cui è assegnato `clear`)
+priorità dei pulsanti (parametro ignorato dal pulsante a cui è assegnato `clear` )
 
 
 ***
