@@ -32,10 +32,16 @@ Tipo di numerazione dei pin ("*BCM*" o "*BOARD*") scelta per i campi successivi
 		}
 	},
 ```
-Informazioni relative ai pulsanti: pin scelti. Per ogni pin/pulsante esistono 2 modalità: `short-press` (pressione normale) e `long-press` (pressione prolungata). A ognuno di essi è possibile assegnare un effetto (es. "*Rainbow swirl fast*") o un colore in formato RGB (es. *[0,128,128]*) oppure nulla (*null*). Sconsiglio di modificare le impostazioni per:
-`"short-press" : "clear"` e `"long-press" : [0,0,0]`. Il primo fa tornare Hyperion alla modalità di cattura rimuovendo effetti/colori precedentemente applicati, il secondo spegne competamente i LEDs rimuovendo prima effetti/colori precedentemente applicati, e poi applicando un colore nero (led nero = led spento) con la stessa priorità della modalità di cattura che, solitamente, è la più bassa di tutte (così che qualunque comando con priorità possa sovrascriverlo).
+Informazioni relative ai pulsanti: pin scelti. Per ogni pin/pulsante esistono 2 modalità: `short-press` (pressione normale) e `long-press` (pressione prolungata). A ognuno di essi è possibile assegnare un effetto (es. `"Rainbow swirl fast"` ) o un colore in formato RGB (es. `[0,128,128]` ) oppure nulla ( `null` ). Sconsiglio di modificare:
+```json
+{
+	"short-press" : "clear",  
+	"long-press" : [0,0,0]
+}
+```
+Il primo fa tornare Hyperion alla modalità di cattura rimuovendo effetti/colori precedentemente applicati, il secondo, solo quando assegnato insieme a `"short-press" : "clear"`, spegne competamente i LEDs rimuovendo prima effetti/colori precedentemente applicati, e poi applicando un colore nero (led nero = led spento) con la stessa priorità della modalità di cattura che, solitamente, è la più bassa di tutte (così che un comando con qualsiasi priorità possa sovrascriverlo).
 C'è la possibilità aggiungere quanti pulsanti si vuole semplicemente aggiungendo, come primo elemento dopo `"gpio-setup" :
-	{` il seguente codice:
+	{`, il seguente codice:
 ```
 "numero del pin" : 				
 		{
