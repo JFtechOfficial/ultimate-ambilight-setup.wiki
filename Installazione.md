@@ -6,4 +6,4 @@
 
 :arrow_forward: [Addon Kodi](Addon-Kodi)
 
-:arrow_forward: [Fan](Fan)
+:arrow_forward: [Ventola](Ventola)
