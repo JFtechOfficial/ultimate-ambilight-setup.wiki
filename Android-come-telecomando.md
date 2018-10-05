@@ -7,6 +7,8 @@ Le migliori opzioni sono:
 * [kore](https://play.google.com/store/apps/details?id=org.xbmc.kore)
 * [yatse](https://play.google.com/store/apps/details?id=org.leetzone.android.yatsewidgetfree)
 
+(è necessario abilitare il controllo da app esterne dalle impostazioni di Kodi)
+
 ## Telecomando Hyperion
 Per lanciare effetti, cambiare colore o rimuovere effetti/colori precedentemente applicati si può utilizza alternativamente:
 * [hyperion remote](https://play.google.com/store/apps/details?id=nl.hyperion.hyperionfree) 
