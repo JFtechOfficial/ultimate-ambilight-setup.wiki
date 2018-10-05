@@ -31,7 +31,7 @@ Le seguenti applicazioni necessitano dei premessi di root per funzionare, ma mer
 * [f.lux](https://play.google.com/store/apps/details?id=com.justgetflux.flux) permette di filtrare la luce blu che proviene dallo schermo del dispositivo durante le ore notturne per non affaticare gli occhi in un contesto di scarsa illuminazione sui dispositivi che non possiedono questa funzionalità (è consigliato inoltre uno sfondo dai colori scuri)
 * Apps/impostazioni di risparmio energetico cambiano a seconda del dispositivo/versione di Android. Su Jelly Bean uso:
 * * [Greenefy](https://play.google.com/store/apps/details?id=com.oasisfeng.greenify) (xposed) permette di applicare alle app la modalità doze anche su dispositivi che non la supportano. Inoltre è possibile attivare la modalità doze in maniera più aggressiva
-* * [BootManager](https://play.google.com/store/apps/details?id=de.defim.apk.bootmanager) (xposed) permette di impedire alle app di avviarsi al boot
+* * [BootManager](https://play.google.com/store/apps/details?id=de.defim.apk.bootmanager) (xposed) permette di impedire alle app (es. Spotify) di avviarsi al boot
 * * [Power Nap](https://play.google.com/store/apps/details?id=net.jzhang.powernap) (xposed) permette di risparmiare batteria quando il dispositivo è inattivo riducendo i consumi quasi a zero
 
 ## Caminetto
