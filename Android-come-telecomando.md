@@ -12,7 +12,7 @@ Le migliori opzioni sono:
 ## Telecomando Hyperion
 Per lanciare effetti, cambiare colore o rimuovere effetti/colori precedentemente applicati si può utilizza alternativamente:
 * [hyperion remote](https://play.google.com/store/apps/details?id=nl.hyperion.hyperionfree) 
-* altro hyperion remote (compatibile con vecchi dispositivi)
+* altro hyperion remote (compatibile con vecchi dispositivi, non più presente sul PlayStore)
 * [hyperion remote web](http://gamadril.github.io/hyperion-remote/) via scorciatoia di Chrome (compatibile con vecchi dispositivi)
 
 ## Google Assistant
