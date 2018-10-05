@@ -13,8 +13,11 @@ Successivamente da <https://io.adafruit.com/> saranno necessari:
 
 _screenshots_
 
+## Yandex
+ Se si usa la lingua inglese per comunicare con l'Assistente Google O non si desidera applicare colori tramite l'Assistente vocale è possibile saltare questo passaggio. Altrimenti per poter applicare un colore bisogna tradurre il nome del colore dalla lingua di partenza all'inglese. Per fare ciò è necessaria una API key da <https://translate.yandex.com/developers/keys>
+
 ## client.json
-L'ultimo passo consiste nel configurare il client subscriber che dovrà girare in locale sul Raspberry Pi.
+L'ultimo passo consiste nel configurare il client subscriber che dovrà girare in locale sul Raspberry Pi. Questa procedura può essere eseguita durante l'esecuzione dello script di installazione dell'**Ultimate Ambilight Setup**, oppure scrivendo sul file `client.json` a mano
 * hyperion_server
 ```json
 "hyperion_server":
@@ -50,7 +53,7 @@ Informazioni relative a Hyperion: l'indirizzo IP del dispositivo su cui è in es
               "from_language": "it"
           },
 ```
- Informazioni relative al motore di traduzione: per poter applicare un colore, se si usa una lingua diversa dall'inglese,  è necessaria una API key da <https://translate.yandex.com/developers/keys> per poter tradurre il nome del colore. Inoltre bisogna specificare la lingua di partenza (se non si inserisce alcun valore verrà scelta la lingua di sistema). Se si usa la lingua inglese non è necessario riempire il campo `API_key`, ma è comunque necessario specificare il valore di `from_language` con la lingua "en"
+ Informazioni relative al motore di traduzione: API key e lingua di partenza (se non si inserisce alcun valore verrà scelta la lingua di sistema). Se si usa la lingua inglese non è necessario riempire il campo `API_key`, ma è comunque necessario specificare il valore di `from_language` con la lingua "en"
 * kodi_server
 ```json
 "kodi_server":
