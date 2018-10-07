@@ -1,9 +1,49 @@
-elenco:
 
+## Ambilight
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| APA 102 LED strip | 5m, 60 led/m | link | **_link_** | link |
-| Raspberry Pi 3B/3B+ | anche 2B è ok| link | link | **_link_** |
+| Striscia LED APA 102 | 5m, 60 led/m | link | **_link_** | link |
+| Raspberry Pi 3B/3B+ | anche 2B è ok | link | link | **_link_** |
+| microSD card | Class 10 o superiore, 16GB o superiore | link | **_link_** | link |
+| 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | link | link | **_link_** |
+| cavo microUSB | per alimentare il Raspberry | link | **_link_** | link |
+| hub USB alimentato esternamente | a 5V (via USB) | link | link | **_link_** |
+| USB video grabber | chipset: | link | **_link_** | link |
+| connettore RCA | maschio-maschio | link | **_link_** | link |
+| convertitore HDMI to RCA | alimentato esternamente | link | **_link_** | link |
+| Splitter HDMI | alimentato esternamente | link | **_link_** | link |
+| Auto-switch HDMI |  | link | **_link_** | link |
+| 3 cavi HDMI | lunghezze da 0,3m a 1m | link | **_link_** | link |
+| prolunga per striscia LED | 2/3m circa | link | **_link_** | link |
+| connettori ad angolo | a 4 pin | link | **_link_** | link |
+| barrel jack | maschio | link | **_link_** | link |
+| level shifter | modello: | link | **_link_** | link |
+| 14 pin socket |  | link | **_link_** | link |
+| LED rounded male pins |  | link | **_link_** | link |
+| Squared male pins |  | link | **_link_** | link |
+| Squared female pins |  | link | **_link_** | link |
+| solder board | 24x10 | link | **_link_** | link |
+| Wires | | link | **_link_** | link |
+| Ribbon cable | | link | **_link_** | link |
+
+## Pulsanti
+| Componente    | Descrizione   | Amazon | AliExpress | GearBest |
+| ------------- |---------------| -------| -----------| ---------|
+| Pulsanti | almeno 2 | link | **_link_** | link |
+| connettori faston | 2 per pulsante | link | link | **_link_** |
+| Squared female pins | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Ribbon cable | già comprato per l'[Ambilight](#ambilight)| link | **_link_** | link |
+
+## Ventola
+| Componente    | Descrizione   | Amazon | AliExpress | GearBest |
+| ------------- |---------------| -------| -----------| ---------|
+| Ventola USB | | link | **_link_** | link |
+| solder board | 28x06, già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| transistor NPN | 2n2222 | link | **_link_** | link |
+| resistenza | da 1kOhm | link | **_link_** | link |
+| diodo | | link | **_link_** | link |
+| Squared female pins | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Ribbon cable | già comprato per l'[Ambilight](#ambilight)| link | **_link_** | link |
 
 
 [Costruzione](Costruzione)
