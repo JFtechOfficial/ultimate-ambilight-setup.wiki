@@ -22,12 +22,15 @@
 | LED rounded male pins |  | link | **_link_** | link |
 | Squared male pins |  | link | **_link_** | link |
 | Squared female pins |  | link | **_link_** | link |
+| double height header | 20x2 pins | link | **_link_** | link |
 | solder board | 24x10 | link | **_link_** | link |
 | Wires | | link | **_link_** | link |
 | Ribbon cable | | link | **_link_** | link |
 | guaina termorestringente | | link | **_link_** | link |
 
 ## Pulsanti
+La pulsantiera puoi stampara in 3D, ecco il file: **_link_**
+
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Pulsanti | almeno 2 | link | **_link_** | link |
@@ -40,6 +43,7 @@
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Ventola USB | | link | **_link_** | link |
+| dissipatori in alluminio | | link | **_link_** | link |
 | solder board | 28x06, già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 | transistor NPN | 2N2222A | link | **_link_** | link |
 | resistenza | da 1kOhm | link | **_link_** | link |
@@ -51,6 +55,9 @@
 ## Google Assitant
 Non necessita di hardware aggiuntivo
 
+## Android come telecomando
+Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio **_link_**
+
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
@@ -58,5 +65,12 @@ Non necessita di hardware aggiuntivo
 | multimetro |  | link | **_link_** | link |
 | colla a caldo |  | link | **_link_** | link |
 | phon/heatgun |  | link | **_link_** | link |
+
+## Casing
+questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
+
+| Componente    | Descrizione   | Amazon | AliExpress | GearBest |
+| ------------- |---------------| -------| -----------| ---------|
+|  |  | link | **_link_** | link |
 
 [Costruzione](Costruzione)
