@@ -25,6 +25,7 @@
 | solder board | 24x10 | link | **_link_** | link |
 | Wires | | link | **_link_** | link |
 | Ribbon cable | | link | **_link_** | link |
+| guaina termorestringente | | link | **_link_** | link |
 
 ## Pulsanti
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
@@ -33,17 +34,29 @@
 | connettori faston | 2 per pulsante | link | link | **_link_** |
 | Squared female pins | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 | Ribbon cable | già comprato per l'[Ambilight](#ambilight)| link | **_link_** | link |
+| guaina termorestringente | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Ventola USB | | link | **_link_** | link |
 | solder board | 28x06, già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
-| transistor NPN | 2n2222 | link | **_link_** | link |
+| transistor NPN | 2N2222A | link | **_link_** | link |
 | resistenza | da 1kOhm | link | **_link_** | link |
-| diodo | | link | **_link_** | link |
+| diodo | qualsiasi tipo, io ho usato il 1N4001 | link | **_link_** | link |
 | Squared female pins | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 | Ribbon cable | già comprato per l'[Ambilight](#ambilight)| link | **_link_** | link |
+| guaina termorestringente | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 
+## Google Assitant
+Non necessita di hardware aggiuntivo
+
+## Strumenti
+| Componente    | Descrizione   | Amazon | AliExpress | GearBest |
+| ------------- |---------------| -------| -----------| ---------|
+| Kit saldatore a stagno |  | link | **_link_** | link |
+| multimetro |  | link | **_link_** | link |
+| colla a caldo |  | link | **_link_** | link |
+| phon/heatgun |  | link | **_link_** | link |
 
 [Costruzione](Costruzione)
