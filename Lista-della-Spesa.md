@@ -7,7 +7,7 @@
 | microSD card | Class 10 o superiore, 16GB o superiore | link | **_link_** | link |
 | 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | link | link | **_link_** |
 | cavo microUSB | per alimentare il Raspberry | link | **_link_** | link |
-| hub USB alimentato esternamente | a 5V (via USB) | link | link | **_link_** |
+| hub USB alimentato esternamente | a 5V | link | link | **_link_** |
 | USB video grabber | chipset: | link | **_link_** | link |
 | connettore RCA | maschio-maschio | link | **_link_** | link |
 | convertitore HDMI to RCA | alimentato esternamente | link | **_link_** | link |
@@ -29,28 +29,28 @@
 | guaina termorestringente | | link | **_link_** | link |
 
 ## Pulsanti
-La pulsantiera puoi stampara in 3D, ecco il file: **_link_**
+La pulsantiera puoi stamparla in 3D, ecco il file: **_link_**
 
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Pulsanti | almeno 2 | link | **_link_** | link |
 | connettori faston | 2 per pulsante | link | link | **_link_** |
-| Squared female pins | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
-| Ribbon cable | già comprato per l'[Ambilight](#ambilight)| link | **_link_** | link |
-| guaina termorestringente | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Squared female pins | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Ribbon cable | già usato per l'[Ambilight](#ambilight)| link | **_link_** | link |
+| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Ventola USB | | link | **_link_** | link |
 | dissipatori in alluminio | | link | **_link_** | link |
-| solder board | 28x06, già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| solder board | 28x06, già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 | transistor NPN | 2N2222A | link | **_link_** | link |
 | resistenza | da 1kOhm | link | **_link_** | link |
 | diodo | qualsiasi tipo, io ho usato il 1N4001 | link | **_link_** | link |
-| Squared female pins | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
-| Ribbon cable | già comprato per l'[Ambilight](#ambilight)| link | **_link_** | link |
-| guaina termorestringente | già comprato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Squared female pins | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Ribbon cable | già usato per l'[Ambilight](#ambilight)| link | **_link_** | link |
+| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
 
 ## Google Assitant
 Non necessita di hardware aggiuntivo
