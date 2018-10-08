@@ -24,9 +24,10 @@
 | Squared female pins |  | link | **_link_** | link |
 | double height header | 20x2 pins | link | **_link_** | link |
 | solder board | 24x10 | link | **_link_** | link |
-| Wires | | link | **_link_** | link |
+| cavi | rosso e nero, 20AWG circa | link | **_link_** | link |
 | Ribbon cable | | link | **_link_** | link |
 | guaina termorestringente | | link | **_link_** | link |
+| cavo di alimentazione con spina | 220V | link | **_link_** | link |
 
 ## Pulsanti
 La pulsantiera puoi stamparla in 3D, ecco il file: **_link_**
@@ -66,11 +67,23 @@ Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio **_link_**
 | colla a caldo |  | link | **_link_** | link |
 | phon/heatgun |  | link | **_link_** | link |
 
-## Casing
+## Opzionali
 questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
 
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-|  |  | link | **_link_** | link |
+| fascette da elettricista |  | link | **_link_** | link |
+| passacavi adesivi | o ganci adesivi per le fascette | link | **_link_** | link |
+| guaina passacavi |  | link | **_link_** | link |
+| prolunga HDMI + USB |  | link | **_link_** | link |
+| cavo HDMI | 0,2m | link | **_link_** | link |
+| pannello per connettori keystones |  | link | **_link_** | link |
+| connettori keystones HDMI | x2 | link | **_link_** | link 
+| connettori keystones USB | x2 | link | **_link_** | link |
+| connettore keystone ethernet |  | link | **_link_** | link |
+| cavi ethernet | 0,5m e 1m | link | **_link_** | link |
+| presa | con interruttore e fusibile | link | **_link_** | link |
+| cavi | Fase, Neutro e Massa | link | **_link_** | link |
+
 
 [Costruzione](Costruzione)
