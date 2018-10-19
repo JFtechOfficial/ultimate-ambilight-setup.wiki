@@ -39,7 +39,7 @@ Informazioni relative ai pulsanti: pin scelti. Per ogni pin/pulsante esistono 2 
 }
 ```
 Il primo fa tornare Hyperion alla modalità di cattura rimuovendo effetti/colori precedentemente applicati, il secondo, solo quando assegnato insieme a `"short-press" : "clear"`, spegne competamente i LEDs rimuovendo prima effetti/colori precedentemente applicati, e poi applicando un colore nero (led nero = led spento) con la stessa priorità della modalità di cattura che, solitamente, è la più bassa di tutte (così che un comando con qualsiasi priorità possa sovrascriverlo).
-C'è la possibilità aggiungere quanti pulsanti si vuole semplicemente aggiungendo, come primo elemento dopo `"gpio-setup" :
+Puoi aggiungere quanti pulsanti vuoi semplicemente aggiungendo, come primo elemento dopo `"gpio-setup" :
 	{`, il seguente codice:
 ```
 "numero del pin" : 				
