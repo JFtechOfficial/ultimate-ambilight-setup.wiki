@@ -79,7 +79,7 @@ Informazioni relative a Hyperion: l'indirizzo IP del dispositivo su cui è in es
 Informazioni relative alle azioni personalizzate che viaggiano sul feed per i messaggi di diversa natura: messaggio da ricevere e cosa lanciare quando esso viene ricevuto (è possibile assegnare un effetto, un colore, `"clear"` oppure `null`). Puoi aggiungere quante azioni personalizzate vuoi semplicemente aggiungendo, come primo elemento dopo `"custom_actions": [` il seguente codice:
 ```
           {
-            "message": "*your_message*",
+            "message": "*il_tuo_messaggio*",
             "target": "effetto"/colore/"clear"/null
           },
 ```
