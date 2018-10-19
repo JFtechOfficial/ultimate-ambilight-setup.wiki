@@ -3,7 +3,7 @@ Per il pulsante di accensione/spegnimento è OBBLIGATORIO utilizzare il pin 3 (B
 Per gli altri bottoni consiglio un pin tra questi: [17, 27, 22, 23, 24, 25, 5, 6, 16, 26] (BCM). [Qui]() puoi trovare un modello della pulsantiera che puoi stampare in 3D
 
 ## Software
-Ora è necessario configurare la parte software della pulsantiera. Questa procedura può essere eseguita durante l'esecuzione dello script di installazione dell'**Ultimate Ambilight Setup**, oppure scrivendo sul file `buttons.json` a mano:
+Ora è necessario configurare la parte software della pulsantiera. Questa procedura può essere eseguita scrivendo sul file `buttons.json`:
 * gpio-mode
 ```json
 "gpio-mode" : "BCM",
