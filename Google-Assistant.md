@@ -66,6 +66,25 @@ Informazioni relative a Hyperion: l'indirizzo IP del dispositivo su cui è in es
 ```
  Informazioni relative al server Kodi:  l'indirizzo IP del dispositivo su cui è in esecuzione Kodi ("127.0.0.1" se è lo stesso dispositivo che fa girare questo script), il percorso locale o il link da internet del video che vuoi riprodurre nella modalità caminetto (supportati: YouTube, Dropbox, Flickr, GoogleDrive, Reddit, Twitch:video, Vimeo, VK e molti altri)
 
+* custom actions
+```json
+"custom_actions":
+          [
+          {
+            "message": "ON",
+            "target": [255, 255, 255]
+          }
+          ]
+```
+Informazioni relative alle azioni personalizzate che viaggiano sul feed per i messaggi di diversa natura: messaggio da ricevere e cosa lanciare quando esso viene ricevuto (è possibile assegnare un effetto, un colore, `"clear"` oppure `null`). Puoi aggiungere quante azioni personalizzate vuoi semplicemente aggiungendo, come primo elemento dopo `"custom_actions": [` il seguente codice:
+```
+          {
+            "message": "*your_message*",
+            "target": "effetto"/colore/"clear"/null
+          },
+```
+
+
 ***
 
 :arrow_forward: [Pulsanti](Pulsanti)
