@@ -18,7 +18,7 @@ _screenshots_
  Se si usa la lingua inglese per comunicare con l'Assistente Google OPPURE non si desidera applicare colori tramite l'Assistente vocale è possibile saltare questo passaggio. Altrimenti per poter applicare un colore bisogna tradurre il nome del colore dalla lingua di partenza all'inglese. Per fare ciò è necessaria una API key da <https://translate.yandex.com/developers/keys>
 
 ## client.json
-L'ultimo passo consiste nel configurare il client subscriber che dovrà girare in locale sul Raspberry Pi. Questa procedura può essere eseguita durante l'esecuzione dello script di installazione dell'**Ultimate Ambilight Setup**, oppure scrivendo sul file `client.json` a mano
+L'ultimo passo consiste nel configurare il client subscriber che dovrà girare in locale sul Raspberry Pi. Questa procedura può essere eseguita scrivendo sul file `client.json`:
 * hyperion_server
 ```json
 "hyperion_server":
