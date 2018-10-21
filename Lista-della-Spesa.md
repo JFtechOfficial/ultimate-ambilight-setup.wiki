@@ -2,9 +2,9 @@
 ## Ambilight
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Striscia LED APA 102 | 5m, 60 led/m | link | **_link_** | link |
-| Raspberry Pi 3B/3B+ | anche 2B è ok | link | link | **_link_** |
-| microSD card | Class 10 o superiore, 16GB o superiore | link | **_link_** | link |
+| Striscia LED APA 102 | 5m, 60 led/m, pcb del colore della scocca della TV | [link](https://amzn.to/2EBM64M) | [**_link_**](http://s.click.aliexpress.com/e/bq1EM7ED) |  |
+| Raspberry Pi 3B/3B+ | anche 2B è ok | [link](https://amzn.to/2yRubB0) | | [link](https://it.gearbest.com/raspberry-pi/pp_009529452162.html?wid=1433363&lkid=16642784) |
+| microSD card | Class 10 o superiore, 16GB o superiore | link |  | |
 | 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | link | link | **_link_** |
 | cavo microUSB | per alimentare il Raspberry | link | **_link_** | link |
 | hub USB alimentato esternamente | a 5V | link | link | **_link_** |
