@@ -3,7 +3,7 @@
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Striscia LED APA 102 | 5m, 60 led/m, pcb del colore della scocca della TV | [link](https://amzn.to/2EBM64M) | [link](http://s.click.aliexpress.com/e/bq1EM7ED) |  |
-| Raspberry Pi 3B/3B+ | anche 2B è ok | [link](https://amzn.to/2yRubB0) | | [link]((https://it.gearbest.com/raspberry-pi/pp_009529452162.html?wid=1433363&lkid=16642784) |
+| Raspberry Pi 3B/3B+ | anche 2B è ok | [link](https://amzn.to/2yRubB0) | | [link](https://it.gearbest.com/raspberry-pi/pp_009529452162.html?wid=1433363&lkid=16642784) |
 | microSD card | Class 10 o superiore, 16GB o superiore | [link](https://amzn.to/2Al9nnj) |  | |
 | 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | [link](https://amzn.to/2NTg5EF) | [link](http://s.click.aliexpress.com/e/cCZg4G3r) | |
 | cavo microUSB | per alimentare il Raspberry |  |  |  |
