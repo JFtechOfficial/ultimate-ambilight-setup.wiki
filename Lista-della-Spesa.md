@@ -2,88 +2,88 @@
 ## Ambilight
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Striscia LED APA 102 | 5m, 60 led/m, pcb del colore della scocca della TV | [link](https://amzn.to/2EBM64M) | [**_link_**](http://s.click.aliexpress.com/e/bq1EM7ED) |  |
-| Raspberry Pi 3B/3B+ | anche 2B è ok | [link](https://amzn.to/2yRubB0) | | [link](https://it.gearbest.com/raspberry-pi/pp_009529452162.html?wid=1433363&lkid=16642784) |
-| microSD card | Class 10 o superiore, 16GB o superiore | link |  | |
-| 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | link | link | **_link_** |
-| cavo microUSB | per alimentare il Raspberry | link | **_link_** | link |
-| hub USB alimentato esternamente | a 5V | link | link | **_link_** |
-| USB video grabber | chipset: | link | **_link_** | link |
-| connettore RCA | maschio-maschio | link | **_link_** | link |
-| convertitore HDMI to RCA | alimentato esternamente | link | **_link_** | link |
-| Splitter HDMI | alimentato esternamente | link | **_link_** | link |
-| Auto-switch HDMI |  | link | **_link_** | link |
-| 3 cavi HDMI | lunghezze da 0,3m a 1m | link | **_link_** | link |
-| prolunga per striscia LED | 2/3m circa | link | **_link_** | link |
-| connettori ad angolo | a 4 pin | link | **_link_** | link |
-| barrel jack | maschio | link | **_link_** | link |
-| level shifter | modello: | link | **_link_** | link |
-| 14 pin socket |  | link | **_link_** | link |
-| LED rounded male pins |  | link | **_link_** | link |
-| Squared male pins |  | link | **_link_** | link |
-| Squared female pins |  | link | **_link_** | link |
-| double height header | 20x2 pins | link | **_link_** | link |
-| solder board | 24x10 | link | **_link_** | link |
-| cavi | rosso e nero, 20AWG circa | link | **_link_** | link |
-| Ribbon cable | | link | **_link_** | link |
-| guaina termorestringente | | link | **_link_** | link |
-| cavo di alimentazione con spina | 220V | link | **_link_** | link |
+| Striscia LED APA 102 | 5m, 60 led/m, pcb del colore della scocca della TV | [link](https://amzn.to/2EBM64M) | [link](http://s.click.aliexpress.com/e/bq1EM7ED) |  |
+| Raspberry Pi 3B/3B+ | anche 2B è ok | [link](https://amzn.to/2yRubB0) | | [link]((https://it.gearbest.com/raspberry-pi/pp_009529452162.html?wid=1433363&lkid=16642784) |
+| microSD card | Class 10 o superiore, 16GB o superiore | [link](https://amzn.to/2Al9nnj) |  | |
+| 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | [link](https://amzn.to/2NTg5EF) | [link](http://s.click.aliexpress.com/e/cCZg4G3r) | |
+| cavo microUSB | per alimentare il Raspberry |  |  |  |
+| hub USB alimentato esternamente | a 5V | [link](https://amzn.to/2S5WlRG) | [link]() | [link]() |
+| USB video grabber | chipset UTV007 | [link](https://amzn.to/2S5DUMQ) | [link](http://s.click.aliexpress.com/e/bs5iVrPF) | [link](https://it.gearbest.com/networking-communication/pp_47338.html?wid=1433363&lkid=16643208) |
+| connettore RCA | maschio-maschio | [link](https://amzn.to/2OD8yyQ) | [link](http://s.click.aliexpress.com/e/csljUap7) | |
+| convertitore HDMI to RCA | alimentato esternamente | [link](https://amzn.to/2CXGUqb) | [link](http://s.click.aliexpress.com/e/cZpAwMIl) | [link](https://it.gearbest.com/cables-connectors/pp_009395413243.html?wid=1433363&lkid=16644117) |
+| Splitter HDMI | alimentato esternamente | [link](https://amzn.to/2CZIqYM) | [link](http://s.click.aliexpress.com/e/ctzk6RTx) | [link](https://it.gearbest.com/office-electronics/pp_1616149.html?wid=1433363&lkid=16646009) |
+| Auto-switch HDMI |  | [link]() | [link](http://s.click.aliexpress.com/e/bMcumxA1) | [link](https://it.gearbest.com/cables-connectors/pp_1002106.html?wid=1433363&lkid=16646020) |
+| 3 cavi HDMI | lunghezze da 0,3m a 1m | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) | [link](https://it.gearbest.com/cables-connectors/pp_1402660.html?wid=1433363&lkid=16646078) |
+| prolunga per striscia LED | 2/3m circa | [link](https://amzn.to/2OF3eeJ) | [link](http://s.click.aliexpress.com/e/bM6I6nQh) | |
+| connettori ad angolo | a 4 pin. Non sono della misura corretta, serve comunque saldare | [link](https://amzn.to/2OFPaBp) | [link](http://s.click.aliexpress.com/e/bzyzT1Ih) | [link](https://it.gearbest.com/led-accessories/pp_1350004.html?wid=1433363&lkid=16646277) |
+| barrel jack | maschio | [link]() | [link]() | [link]() |
+| level shifter | modello: 74AHCT125 (comprato in un negozio di elettronica)|  |  |  |
+| 14 pin IC socket |  |  | [link](http://s.click.aliexpress.com/e/cmd3HujP) | |
+| pin header | maschio-maschio, per connettore quadrato | [link]() | [link]() | [link]() |
+| pin header rotondo | maschio-maschio, per striscia LED | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) | |
+| Squared female pin connectors |  | [link]() | [link]() | [link]() |
+| double height header | 20x2 pins | [link]() | [link]() | [link]() |
+| solder board | 24x10 | [link]() | [link]() | [link]() |
+| cavi | rosso e nero, 20AWG circa | [link]() | [link]() | [link]() |
+| Ribbon cable | | [link]() | [link]() | [link]() |
+| guaina termorestringente | | [link]() | [link]() | [link]() |
+| cavo di alimentazione con spina | 220V (Italia) | [link]() | [link]() | [link]() |
 
 ## Pulsanti
-La pulsantiera puoi stamparla in 3D, ecco il file: **_link_**
+La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
 
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Pulsanti | almeno 2 | link | **_link_** | link |
-| connettori faston | 2 per pulsante | link | link | **_link_** |
-| Squared female pins | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
-| Ribbon cable | già usato per l'[Ambilight](#ambilight)| link | **_link_** | link |
-| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Pulsanti | almeno 2 | [link]() | [link]() | [link]() |
+| connettori faston | 2 per pulsante | [link]() | [link]() | [link]() |
+| Squared female pins | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
+| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Ventola USB | | link | **_link_** | link |
-| dissipatori in alluminio | | link | **_link_** | link |
-| solder board | 28x06, già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
-| transistor NPN | 2N2222A | link | **_link_** | link |
-| resistenza | da 1kOhm | link | **_link_** | link |
-| diodo | qualsiasi tipo, io ho usato il 1N4001 | link | **_link_** | link |
-| Squared female pins | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
-| Ribbon cable | già usato per l'[Ambilight](#ambilight)| link | **_link_** | link |
-| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | link | **_link_** | link |
+| Ventola USB | | [link]() | [link]() | [link]() |
+| dissipatori in alluminio | | [link]() | [link]() | [link]() |
+| solder board | 28x06, già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| transistor NPN | 2N2222A | [link]() | [link]() | [link]() |
+| resistenza | da 1kOhm | [link]() | [link]() | [link]() |
+| diodo | qualsiasi tipo, io ho usato il 1N4001 | [link]() | [link]() | [link]() |
+| Squared female pins | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
+| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 
 ## Google Assitant
 Non necessita di hardware aggiuntivo
 
 ## Android come telecomando
-Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio **_link_**
+Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio [link]()
 
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Kit saldatore a stagno |  | link | **_link_** | link |
-| multimetro |  | link | **_link_** | link |
-| colla a caldo |  | link | **_link_** | link |
-| phon/heatgun |  | link | **_link_** | link |
+| Kit saldatore a stagno |  | [link]() | [link]() | [link]() |
+| multimetro |  | [link]() | [link]() | [link]() |
+| colla a caldo |  | [link]() | [link]() | [link]() |
+| phon/heatgun |  | [link]() | [link]() | [link]() |
 
 ## Opzionali
 questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
 
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| fascette da elettricista |  | link | **_link_** | link |
-| passacavi adesivi | o ganci adesivi per le fascette | link | **_link_** | link |
-| guaina passacavi |  | link | **_link_** | link |
-| prolunga HDMI + USB |  | link | **_link_** | link |
-| cavo HDMI | 0,2m | link | **_link_** | link |
-| pannello per connettori keystones |  | link | **_link_** | link |
-| connettori keystones HDMI | x2 | link | **_link_** | link 
-| connettori keystones USB | x2 | link | **_link_** | link |
-| connettore keystone ethernet |  | link | **_link_** | link |
-| cavi ethernet | 0,5m e 1m | link | **_link_** | link |
-| presa | con interruttore e fusibile | link | **_link_** | link |
-| cavi | Fase, Neutro e Massa | link | **_link_** | link |
+| fascette da elettricista |  | [link]() | [link]() | [link]() |
+| passacavi adesivi | o ganci adesivi per le fascette | [link]() | [link]() | [link]() |
+| guaina passacavi |  | [link]() | [link]() | [link]() |
+| prolunga HDMI + USB |  | [link]() | [link]() | [link]() |
+| cavo HDMI | 0,2m | [link]() | [link]() | [link]() |
+| pannello per connettori keystones |  | [link]() | [link]() | [link]() |
+| connettori keystones HDMI | x2 | [link]() | [link]() | [link]()
+| connettori keystones USB | x2 | [link]() | [link]() | [link]() |
+| connettore keystone ethernet |  | [link]() | [link]() | [link]() |
+| cavi ethernet | 0,5m e 1m | [link]() | [link]() | [link]() |
+| presa | con interruttore e fusibile | [link]() | [link]() | [link]() |
+| cavi | Fase, Neutro e Massa | [link]() | [link]() | [link]() |
 
 
 [Costruzione](Costruzione)
