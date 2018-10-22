@@ -45,13 +45,13 @@ La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
 | ------------- |---------------| -------| -----------| ---------|
 | Ventola USB | | [link]() | [link]() | [link]() |
 | dissipatori in alluminio | | [link]() | [link]() | [link]() |
-| solder board | 28x06, già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| solder board | 28x06, già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 | transistor NPN | 2N2222A | [link]() | [link]() | [link]() |
 | resistenza | da 1kOhm | [link]() | [link]() | [link]() |
 | diodo | qualsiasi tipo, io ho usato il 1N4001 | [link]() | [link]() | [link]() |
-| Squared female pins | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
-| Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
-| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| Squared female pins | già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| Ribbon cable | già comprato in precedenza per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
+| guaina termorestringente | già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 
 ## Google Assitant
 Non necessita di hardware aggiuntivo
