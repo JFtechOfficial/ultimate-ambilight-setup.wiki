@@ -1,3 +1,4 @@
+Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**Ultimate Ambilight Setup**. Può sembrare una lista lunga e spaventosa, ma ho deciso di includere ogni singolo pezzo, per fornire una panoramica completa, adatta anche per i più inesperti
 
 ## Ambilight
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
