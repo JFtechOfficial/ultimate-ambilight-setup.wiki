@@ -39,7 +39,7 @@ Le seguenti applicazioni necessitano dei premessi di root per funzionare, ma mer
 ## Caminetto
 anche se non hai seguito la [guida per comandare Hyperion con Google Assistant](Google-Assistant), è possibile configurare la modalità caminetto andando su youtube tramite Chrome (imposta la visualizzazione "Sito desktop" da Chrome, se necessario), scegliendo un video di un caminetto acceso (es: https://m.youtube.com/watch?v=ZW6NmUsok2c ), o di quello che più preferisci, e selezionando "Aggiungi a schermata Home" da Chrome. In questo modo verrà aggiunta una nuova icona nella schermata Home che, una volta lanciata, riporta al video scelto. Quindi da Chrome sarà necessario andare su "condividi" e scegliere l'app [Telecomando Kodi](#telecomando-kodi) che hai installato per riprodurre il video su Kodi
 
-## Nova launcher
+## Launcher
 per avere non solo le funzionalità, ma anche il look n feel di un telecomando consiglio l'installazione di Nova launcher, un launcher Andorid molto noto per la sula leggerezza, fluidità e possibilità di customizzazione. Le impostazioni che consiglio sono:
 * nessuna lockscreen
 * fast animations
