@@ -18,7 +18,7 @@ Per lanciare effetti, cambiare colore o rimuovere effetti/colori precedentemente
 ## Google Assistant
 Se hai seguito la [guida per comandare Hyperion con Google Assistant](Google-Assistant), allora può essere utile integrare l'assistente vocale nel tablet/telecomando. Si può utilizza alternativamente l'app:
 * [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox)/[Google Assistant](https://play.google.com/store/apps/details?id=com.google.android.apps.googleassistant)
-* [Allo](https://play.google.com/store/apps/details?id=com.google.android.apps.fireball) (compatibile con vecchi dispositivi). La prima volta è necessario lanciare l'app e avviare una chat con l'Assistente Google. Dopo di ciò la chat rimarrà salvata nell'app e sarà possibile comunicare con Google Assistant anche con la voce (all'interno di Allo)
+* [Allo](https://play.google.com/store/apps/details?id=com.google.android.apps.fireball) (compatibile con vecchi dispositivi). La prima volta è necessario lanciare l'app e avviare una chat con l'Assistente Google. Dopo di ciò la chat rimarrà salvata nell'app e sarà possibile comunicare con Google Assistant anche con la voce (all'interno di Allo). Installando [Allistant](https://github.com/arunkumar9t2/allistant) è possibile avviare direttamente la chat con l'assistente vocale (un tap di meno da fare!)
 
 ## Raspberry Pi Manager
 Per monitorare il proprio Raspberry Pi (utilizzo CPU, RAM, Storage, ecc.) da remoto l'app che utilizzo è:
