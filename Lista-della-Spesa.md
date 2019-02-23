@@ -14,7 +14,7 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | convertitore HDMI to RCA | alimentato esternamente | [link](https://amzn.to/2CXGUqb) | [link](http://s.click.aliexpress.com/e/cZpAwMIl) | [link](https://it.gearbest.com/cables-connectors/pp_009395413243.html?wid=1433363&lkid=16644117) |
 | Splitter HDMI | alimentato esternamente | [link](https://amzn.to/2CZIqYM) | [link](http://s.click.aliexpress.com/e/ctzk6RTx) | [link](https://it.gearbest.com/office-electronics/pp_1616149.html?wid=1433363&lkid=16646009) |
 | Auto-switch HDMI |  | [link]() | [link](http://s.click.aliexpress.com/e/bMcumxA1) | [link](https://it.gearbest.com/cables-connectors/pp_1002106.html?wid=1433363&lkid=16646020) |
-| 3 cavi HDMI | lunghezze da 0,3m a 1m | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) | [link](https://it.gearbest.com/cables-connectors/pp_1402660.html?wid=1433363&lkid=16646078) |
+| 3 cavi HDMI | lunghezze 0,3m, 0,5m o 1m, a seconda delle esigenze | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) | [link](https://it.gearbest.com/cables-connectors/pp_1402660.html?wid=1433363&lkid=16646078) |
 | prolunga per striscia LED | 2/3m circa | [link](https://amzn.to/2OF3eeJ) | [link](http://s.click.aliexpress.com/e/bM6I6nQh) | |
 | connettori ad angolo | a 4 pin. Non sono della misura corretta, serve comunque saldare | [link](https://amzn.to/2OFPaBp) | [link](http://s.click.aliexpress.com/e/bzyzT1Ih) | [link](https://it.gearbest.com/led-accessories/pp_1350004.html?wid=1433363&lkid=16646277) |
 | barrel jack | maschio | [link]() | [link]() | [link]() |
@@ -32,15 +32,16 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | kit di connettori | spade, faston, etc... | [link]() | [link]() | [link]() |
 
 ## Pulsanti
-La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
+La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtechOfficial/ultimate-ambilght-setup/tree/master/buttons). Se desideri puoi anche modificare il design per adattarlo alle tue esigenze utilizzando l'editor 3D online [tinkercad](http://tinkercad.com)
 
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Pulsanti | almeno 2 | [link]() | [link]() | [link]() |
+| Pulsanti | io ne ho usati 4 | [link]() | [link]() | [link]() |
 | connettori faston | 2 per pulsante, già comprati con kit di connettori per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
 | Squared female pins | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 | Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
 | guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
+| prolunga HDMI + USB |  | [link]() | [link]() | [link]() |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
@@ -59,7 +60,7 @@ La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
 Non necessita di hardware aggiuntivo
 
 ## Android come telecomando
-Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio [link]()
+Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio [questo]()
 
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
@@ -77,16 +78,16 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 | fascette da elettricista |  | [link]() | [link]() | [link]() |
 | passacavi adesivi | o ganci adesivi per le fascette | [link]() | [link]() | [link]() |
 | guaina passacavi |  | [link]() | [link]() | [link]() |
-| prolunga HDMI + USB |  | [link]() | [link]() | [link]() |
-| cavo HDMI | 0,2m | [link]() | [link]() | [link]() |
 | pannello per connettori keystones |  | [link]() | [link]() | [link]() |
-| connettori keystones HDMI | x2 | [link]() | [link]() | [link]()
-| connettori keystones USB | x2 | [link]() | [link]() | [link]() |
+| connettori keystones HDMI | x3 | [link]() | [link]() | [link]()|
+| cavi HDMI | x2 0,3m o 0,5m da autoswitch HDMI a keystone e x1 2m o 3m da keystone a TV | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) | [link](https://it.gearbest.com/cables-connectors/pp_1402660.html?wid=1433363&lkid=16646078) |
+| connettori keystones USB | x2, uno per trasferimento dati, l'altro usato come caricabatterie | [link]() | [link]() | [link]() |
 | connettore keystone ethernet |  | [link]() | [link]() | [link]() |
-| cavi ethernet | 0,5m e 1m | [link]() | [link]() | [link]() |
+| cavi ethernet | 0,5m da Raspberry a keystone e 1m (o superiore) da keystone a router/switch| [link]() | [link]() | [link]() |
 | presa | con interruttore e fusibile | [link]() | [link]() | [link]() |
 | cavo di alimentazione da PC | compatibile con la suddetta presa | [link]() | [link]() | [link]() |
 | cavi | Fase, Neutro e Massa | [link]() | [link]() | [link]() |
+| barrel jack | maschio, già comprato in precedenza per l'[Ambilight](#ambilight), e femmina | [link]() | [link]() | [link]() |
 
 
 [Costruzione](Costruzione)
