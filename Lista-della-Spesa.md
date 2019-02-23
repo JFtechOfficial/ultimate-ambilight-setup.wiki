@@ -60,7 +60,7 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 Non necessita di hardware aggiuntivo
 
 ## Android come telecomando
-Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio [questo]()
+Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizzo di un tablet dedicato, ad esempio [questo]()
 
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
