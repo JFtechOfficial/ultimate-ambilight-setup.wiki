@@ -1,4 +1,4 @@
-Questa parte descrive come installare l'addon per controllare Hyperion direttamente da Kodi. È necessario Kodi Leia (18) o superiore.
+Questa sezione descrive come installare e utilizzare l'addon per controllare Hyperion direttamente da Kodi. È necessario Kodi Leia (18) o superiore.
 ## Installa la Repo
 * Dirigiti nelle impostazioni->files->aggiungi sorgente e inserisci il link della repository: `https://jftechofficial.github.io/JFtech4Kodi/`
 * Dirigiti in addon->installa da zip e seleziona la sorgente appena aggiunta
