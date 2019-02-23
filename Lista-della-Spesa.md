@@ -8,7 +8,7 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | microSD card | Class 10 o superiore, 16GB o superiore | [link](https://amzn.to/2Al9nnj) |  | |
 | 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | [link](https://amzn.to/2NTg5EF) | [link](http://s.click.aliexpress.com/e/cCZg4G3r) | |
 | cavo microUSB | per alimentare il Raspberry |  |  |  |
-| hub USB alimentato esternamente | a 5V | [link](https://amzn.to/2S5WlRG) | [link]() | [link]() |
+| hub USB alimentato esternamente | a 5V | [link](https://amzn.to/2S5WlRG) | | |
 | USB video grabber | chipset UTV007 | [link](https://amzn.to/2S5DUMQ) | [link](http://s.click.aliexpress.com/e/bs5iVrPF) | [link](https://it.gearbest.com/networking-communication/pp_47338.html?wid=1433363&lkid=16643208) |
 | connettore RCA | maschio-maschio | [link](https://amzn.to/2OD8yyQ) | [link](http://s.click.aliexpress.com/e/csljUap7) | |
 | convertitore HDMI to RCA | alimentato esternamente | [link](https://amzn.to/2CXGUqb) | [link](http://s.click.aliexpress.com/e/cZpAwMIl) | [link](https://it.gearbest.com/cables-connectors/pp_009395413243.html?wid=1433363&lkid=16644117) |
@@ -22,13 +22,14 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | 14 pin IC socket |  |  | [link](http://s.click.aliexpress.com/e/cmd3HujP) | |
 | pin header | maschio-maschio, per connettore quadrato | [link]() | [link]() | [link]() |
 | pin header rotondo | maschio-maschio, per striscia LED | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) | |
-| Squared female pin connectors |  | [link]() | [link]() | [link]() |
+| Squared pin connectors kit |  | [link]() | [link]() | [link]() |
 | double height header | 20x2 pins | [link]() | [link]() | [link]() |
-| solder board | 24x10 | [link]() | [link]() | [link]() |
+| solder board kit | 24x10 | [link]() | [link]() | [link]() |
 | cavi | rosso e nero, 20AWG circa | [link]() | [link]() | [link]() |
 | Ribbon cable | | [link]() | [link]() | [link]() |
 | guaina termorestringente | | [link]() | [link]() | [link]() |
 | cavo di alimentazione con spina | 220V (Italia) | [link]() | [link]() | [link]() |
+| kit di connettori | spade, faston, etc... | [link]() | [link]() | [link]() |
 
 ## Pulsanti
 La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
@@ -36,7 +37,7 @@ La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Pulsanti | almeno 2 | [link]() | [link]() | [link]() |
-| connettori faston | 2 per pulsante | [link]() | [link]() | [link]() |
+| connettori faston | 2 per pulsante, già comprati con kit di connettori per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
 | Squared female pins | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 | Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link]() | [link]() | [link]() |
 | guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
@@ -44,7 +45,7 @@ La pulsantiera puoi stamparla in 3D, ecco il file: [link]()
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Ventola USB | | [link]() | [link]() | [link]() |
+| Ventola USB | | [link](https://amzn.to/2BP9yYu) | [link](http://s.click.aliexpress.com/e/bhNzEAeG) | |
 | dissipatori in alluminio | | [link]() | [link]() | [link]() |
 | solder board | 28x06, già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 | transistor NPN | 2N2222A | [link]() | [link]() | [link]() |
@@ -63,10 +64,10 @@ Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio [link]()
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Kit saldatore a stagno |  | [link]() | [link]() | [link]() |
-| multimetro |  | [link]() | [link]() | [link]() |
-| colla a caldo |  | [link]() | [link]() | [link]() |
-| phon/heatgun |  | [link]() | [link]() | [link]() |
+| Kit saldatore a stagno | Per saldare cavi, connettori, etc | [link]() | [link]() | [link]() |
+| multimetro | per controllare il voltaggio emesso dalla PSU | [link]() | [link]() | [link]() |
+| colla a caldo | per fissare i connettori ad angolo alla TV | [link]() | [link]() | [link]() |
+| phon/heatgun | per restringere la guaina termorestringente | | |  |
 
 ## Opzionali
 questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
