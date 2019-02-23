@@ -85,6 +85,7 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 | connettore keystone ethernet |  | [link]() | [link]() | [link]() |
 | cavi ethernet | 0,5m e 1m | [link]() | [link]() | [link]() |
 | presa | con interruttore e fusibile | [link]() | [link]() | [link]() |
+| cavo di alimentazione da PC | compatibile con la suddetta presa | [link]() | [link]() | [link]() |
 | cavi | Fase, Neutro e Massa | [link]() | [link]() | [link]() |
 
 
