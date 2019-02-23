@@ -1,6 +1,7 @@
 ## Hyperion
-### Update/Upgrade
-### HyperCon
+Per installare e configurare Hyperion ti rimando a questo video tutorial
+
+*VIDEO*
 
 
 ## Ultimate Ambilight Setup
