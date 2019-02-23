@@ -1,7 +1,8 @@
 ## Hardware
 Per prima cosa è necessario collegare i pulsanti ai pin del Raspberry Pi. Per ognuno serve un pin diverso e un pin "ground" che può essere comune.
-Per il pulsante di accensione/spegnimento è OBBLIGATORIO utilizzare il pin 3 (BCM).
-Per gli altri bottoni consiglio un pin tra questi: [17, 27, 22, 23, 24, 25, 5, 6, 16, 26] (BCM). [Qui]() puoi trovare un modello della pulsantiera che puoi stampare in 3D.
+Per il pulsante di accensione/spegnimento è **OBBLIGATORIO** utilizzare il pin 3 (BCM).
+Per gli altri bottoni consiglio un pin tra questi: [17, 27, 22, 23, 24, 25, 5, 6, 16, 26] (BCM). [Qui](https://github.com/JFtechOfficial/ultimate-ambilght-setup/tree/master/buttons) puoi trovare un modello della pulsantiera che puoi stampare in 3D. è diviso in due file, destra e sinistra, che dopo la stampa devono essere incollati insieme. La lunghezza della pulsantiera corrisponde a quella della sensor bar della Wii, in modo che possa essere utilizzata anche come rialzo per quest'ultima. Se desideri puoi anche modificare il design per adattarlo alle tue esigenze utilizzando l'editor 3D online [tinkercad](http://tinkercad.com)
+
 
 Una volta creato il cavo collegarlo da un lato ai pulsanti (tramite i connettori faston) e dall'altro lato al Raspberry Pi
 
