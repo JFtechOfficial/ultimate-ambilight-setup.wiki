@@ -69,6 +69,7 @@ Un qualsiasi tablet con Android Jelly Bean o superiore. Consiglio [questo]()
 | multimetro | per controllare il voltaggio emesso dalla PSU | [link]() | [link]() | [link]() |
 | colla a caldo | per fissare i connettori ad angolo alla TV | [link]() | [link]() | [link]() |
 | phon/heatgun | per restringere la guaina termorestringente | | |  |
+| spellacavi/flush cutter/taglierino | per tagliare e spellare i cavi | | |  |
 
 ## Opzionali
 questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
