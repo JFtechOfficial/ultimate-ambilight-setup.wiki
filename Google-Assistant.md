@@ -18,7 +18,7 @@ _screenshots_
  Se si usa la lingua inglese per comunicare con l'Assistente Google OPPURE non si desidera applicare colori tramite l'Assistente vocale è possibile saltare questo passaggio. Altrimenti per poter applicare un colore bisogna tradurre il nome del colore dalla lingua di partenza all'inglese. Per fare ciò è necessaria una API key da <https://translate.yandex.com/developers/keys>
 
 ## client.json
-L'ultimo passo consiste nel configurare il client subscriber che dovrà girare in locale sul Raspberry Pi. Questa procedura può essere eseguita scrivendo sul file `client.json`:
+L'ultimo passo consiste nel configurare il client subscriber che dovrà comandare Hyperion. Questa procedura può essere eseguita scrivendo sul file `client.json`:
 * hyperion_server
 ```json
 "hyperion_server":
@@ -54,7 +54,7 @@ Informazioni relative a Hyperion: l'indirizzo IP del dispositivo su cui è in es
               "from_language": "it"
           },
 ```
- Informazioni relative al motore di traduzione: API key e lingua di partenza (se non si inserisce alcun valore verrà scelta la lingua di sistema). Se si usa la lingua inglese non è necessario riempire il campo `API_key`, ma è comunque necessario specificare il valore di `from_language` con la lingua `"en"`
+ Informazioni relative al motore di traduzione: API key e lingua di partenza (se non si inserisce alcun valore verrà scelta la lingua di sistema). Se si usa la lingua inglese non è necessario riempire il campo `API_key`, ma è comunque consigliato specificare il valore di `from_language` con la lingua `"en"`
 * kodi_server
 ```json
 "kodi_server":
