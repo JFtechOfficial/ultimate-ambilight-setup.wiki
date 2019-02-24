@@ -91,4 +91,4 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 | barrel jack | maschio, già comprato in precedenza per l'[Ambilight](#ambilight), e femmina | [link]() | [link]() | [link]() |
 
 
-[Costruzione](Costruzione)
+:arrow_forward: [Costruzione](Costruzione)
