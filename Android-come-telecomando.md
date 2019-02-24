@@ -1,5 +1,5 @@
 # Un telecomando smart
-Per sfruttare al meglio le features dell'**Ultimate Ambilight Setup** ho riadattato un vecchio tablet Android al solo scopo di fare da telecomando per il sistema di intrattenimento. Ecco come l'ho configurato per avere il controllo su tutti i componenti e, allo stesso tempo, avere una batteria che dura fino a 1 mese (si, hai letto bene, 1 mese):
+Per sfruttare al meglio le features dell'**Ultimate Ambilight Setup** ho riadattato un vecchio tablet Android al solo scopo di fare da telecomando per il sistema di intrattenimento. Ecco come l'ho configurato per avere il controllo su tutti i componenti e, allo stesso tempo, avere una batteria che dura fino a un mese (si, hai letto bene, 1 mese):
 
 ## Telecomando Kodi
 Utilizzare un'app per comandare Kodi è molto comodo: facilita l'inserimento del testo durante le ricerche, permette un controllo più granulare e specifico a seconda del contesto e dà la possibilità di inviare contenuti a Kodi.
