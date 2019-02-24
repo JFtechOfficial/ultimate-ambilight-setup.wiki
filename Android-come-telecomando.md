@@ -24,7 +24,7 @@ Se hai seguito la [guida per comandare Hyperion con Google Assistant](Google-Ass
 Per monitorare il proprio Raspberry Pi (utilizzo CPU, RAM, Storage, ecc.) da remoto l'app che utilizzo è:
 * [RaspManager](https://play.google.com/store/apps/details?id=com.cea.raspmanager) oltre al monitoraggio delle stats di sistema permette di inviare comandi tramite SSH, gestire manualmente GPIO, accedere al filesystem e comandare la videocamera (se ce ne è una collegata)
 
-Ne esistono molte altre molto simili, ma questa è l'app più completa che ho trovato.
+Ne esistono molte altre molto simili, ma questa è l'app più semplice e allo stesso tempo completa che ho trovato.
 
 ## Root
 Le seguenti applicazioni necessitano dei premessi di root per funzionare, ma meritano lo sforzo:
