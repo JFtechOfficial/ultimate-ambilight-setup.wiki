@@ -79,7 +79,7 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 | fascette da elettricista |  | [link]() | [link]() | [link]() |
 | passacavi adesivi | o ganci adesivi per le fascette | [link]() | [link]() | [link]() |
 | guaina passacavi |  | [link]() | [link]() | [link]() |
-| pannello per connettori keystones |  | [link]() | [link]() | [link]() |
+| pannello per connettori keystones | 4x2 | [link]() | [link]() | [link]() |
 | connettori keystones HDMI | x3 | [link]() | [link]() | [link]()|
 | cavi HDMI | x2 0,3m o 0,5m da autoswitch HDMI a keystone e x1 2m o 3m da keystone a TV | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) | [link](https://it.gearbest.com/cables-connectors/pp_1402660.html?wid=1433363&lkid=16646078) |
 | connettori keystones USB | x2, uno per trasferimento dati, l'altro usato come caricabatterie | [link]() | [link]() | [link]() |
