@@ -1,6 +1,6 @@
 Questa sezione è basata sull'[instructable di Aerandir14](https://www.instructables.com/id/PWM-Regulated-Fan-Based-on-CPU-Temperature-for-Ras/) 
 ## Hardware
-Il circuito da costruire è [questo](https://raw.githubusercontent.com/JFtechOfficial/Raspberry-Pi-PWM-fan/master/PWM_fan_circuit.png). Esso permette di scollegare il GND della ventola tramite un segnale di GPIO dal Raspberry Pi. Inviando il segnale di controllo "molto velocemente" (vedi PWM) in pratica è possibile gestire la velocità di rotazione (RPM) della ventola nonostante essa non possieda questa capacità.
+Il circuito da costruire è [questo](https://raw.githubusercontent.com/JFtechOfficial/Raspberry-Pi-PWM-fan/master/PWM_fan_circuit.png). Permette di scollegare il GND della ventola tramite un segnale di GPIO dal Raspberry Pi. Inviando il segnale di controllo "molto velocemente" (vedi PWM) in pratica è possibile gestire la velocità di rotazione (RPM) della ventola nonostante essa non possieda questa capacità.
 
 In basso, da sinistra a destra troviamo rispettivamente:
 * 5V input
@@ -12,6 +12,7 @@ in alto, da sinistra a destra, da collegare alla ventola, troviamo rispettivamen
 * GND output
 
 
+Ho inoltre stampato in 3D la [cover della ventola](https://www.thingiverse.com/thing:2802474)
 
 ## Software
 Ora è necessario configurare la parte software della ventola. Questa procedura può essere eseguita scrivendo sul file `fan.json`:
@@ -51,6 +52,7 @@ Intervallo di temperature e intervallo di velocità di rotazione (in percentuale
 "hysteresis" : 1,
 ```
 differenza di temperatura al di sopra della quale la velocità della ventola viene aggiornata.
+
 
 Puoi trovare tutto il codice sorgente [qui.](https://github.com/JFtechOfficial/Raspberry-Pi-PWM-fan)
 ***
