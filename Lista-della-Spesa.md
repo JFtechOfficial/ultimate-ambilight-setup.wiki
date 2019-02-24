@@ -20,8 +20,8 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | barrel jack | maschio | [link]() | [link]() | [link]() |
 | level shifter | modello: 74AHCT125 (comprato in un negozio di elettronica)|  |  |  |
 | 14 pin IC socket |  |  | [link](http://s.click.aliexpress.com/e/cmd3HujP) | |
-| pin header | maschio-maschio, per connettore quadrato | [link]() | [link]() | [link]() |
-| pin header rotondo | maschio-maschio, per striscia LED | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) | |
+| pin header | maschio, per connettore quadrato | [link]() | [link]() | [link]() |
+| pin header rotondo | maschio, per striscia LED | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) | |
 | Squared pin connectors kit |  | [link]() | [link]() | [link]() |
 | double height header | 20x2 pins | [link]() | [link]() | [link]() |
 | solder board kit | 24x10 | [link]() | [link]() | [link]() |
@@ -46,7 +46,7 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Ventola USB | io ho usato una da 60mm, ma più o meno va bene qualsiasi dimensione | [link](https://amzn.to/2BP9yYu) | [link](http://s.click.aliexpress.com/e/bhNzEAeG) | |
+| Ventola USB | io ho usato una ventola da 60mm, ma più o meno va bene qualsiasi dimensione | [link](https://amzn.to/2BP9yYu) | [link](http://s.click.aliexpress.com/e/bhNzEAeG) | |
 | dissipatori in alluminio | | [link]() | [link]() | [link]() |
 | solder board | 28x06, già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 | transistor NPN | 2N2222A | [link]() | [link]() | [link]() |
