@@ -8,4 +8,4 @@ Un’evoluzione del bias lighting è l’Ambilight, tecnologia commercializzata 
 
 Di seguito la lista dei componenti necessari
 
-[Lista della Spesa](Lista-della-Spesa)
+:arrow_forward: [Lista della Spesa](Lista-della-Spesa)
