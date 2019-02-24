@@ -46,7 +46,7 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| Ventola USB | da almeno 60mm | [link](https://amzn.to/2BP9yYu) | [link](http://s.click.aliexpress.com/e/bhNzEAeG) | |
+| Ventola USB | io ho usato una da 60mm, ma più o meno va bene qualsiasi dimensione | [link](https://amzn.to/2BP9yYu) | [link](http://s.click.aliexpress.com/e/bhNzEAeG) | |
 | dissipatori in alluminio | | [link]() | [link]() | [link]() |
 | solder board | 28x06, già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | [link]() |
 | transistor NPN | 2N2222A | [link]() | [link]() | [link]() |
