@@ -12,7 +12,7 @@ in alto, da sinistra a destra, da collegare alla ventola, troviamo rispettivamen
 * GND output
 
 
-Ho inoltre stampato in 3D la [cover della ventola](https://www.thingiverse.com/thing:2802474)
+Ho inoltre stampato in 3D [questa cover](https://www.thingiverse.com/thing:2802474) per la ventola.
 
 ## Software
 Ora è necessario configurare la parte software della ventola. Questa procedura può essere eseguita scrivendo sul file `fan.json`:
