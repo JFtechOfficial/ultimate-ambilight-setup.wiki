@@ -1,4 +1,4 @@
-Questa sezione è basata sull'[instructable di Aerandir14](https://www.instructables.com/id/PWM-Regulated-Fan-Based-on-CPU-Temperature-for-Ras/) 
+Questa sezione è basata sull'[instructable di Aerandir14](https://www.instructables.com/id/PWM-Regulated-Fan-Based-on-CPU-Temperature-for-Ras/). Utilizzalo come riferimento e approfondimento per la spiegazione dei componenti
 ## Hardware
 Il circuito da costruire è [questo](https://raw.githubusercontent.com/JFtechOfficial/Raspberry-Pi-PWM-fan/master/PWM_fan_circuit.png). Permette di scollegare il GND della ventola tramite un segnale di GPIO dal Raspberry Pi. Inviando il segnale di controllo "molto velocemente" (vedi PWM) in pratica è possibile gestire la velocità di rotazione (RPM) della ventola nonostante essa non possieda questa capacità.
 
