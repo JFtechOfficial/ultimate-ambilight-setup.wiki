@@ -66,8 +66,8 @@ Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizz
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
 | Kit saldatore a stagno | Per saldare cavi, connettori, etc | [link]() | [link]() | [link]() |
-| multimetro | per controllare il voltaggio emesso dalla PSU | [link]() | [link]() | [link]() |
-| colla a caldo | per fissare i connettori ad angolo alla TV | [link]() | [link]() | [link]() |
+| multimetro | per controllare il voltaggio emesso dalla PSU | [link](https://www.amazon.it/DM01M-Multimetro-Temperature-Continuit%C3%A0-Retroilluminato/dp/B01N0537U0/ref=sr_1_5?s=tools&ie=UTF8&qid=1551111833&sr=1-5&keywords=multimetro) | [link]() | [link]() |
+| colla a caldo | per fissare i connettori ad angolo alla TV | [link](https://www.amazon.it/Andrew-James-bastoncini-confezione-pistole/dp/B01N5R1Y2R/ref=sr_1_2_sspa?s=tools&ie=UTF8&qid=1551111982&sr=1-2-spons&keywords=colla+a+caldo&psc=1) | [link]() | [link]() |
 | phon/heatgun | per restringere la guaina termorestringente | | |  |
 | spellacavi/flush cutter/taglierino | per tagliare e spellare i cavi | | |  |
 
