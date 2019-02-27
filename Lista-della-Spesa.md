@@ -76,9 +76,9 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 
 | Componente    | Descrizione   | Amazon | AliExpress | GearBest |
 | ------------- |---------------| -------| -----------| ---------|
-| fascette da elettricista |  | [link]() | [link]() | [link]() |
-| passacavi adesivi | o ganci adesivi per le fascette | [link]() | [link]() | [link]() |
-| guaina passacavi |  | [link]() | [link]() | [link]() |
+| fascette da elettricista |  | [link](https://www.amazon.it/intervisio-Cablaggio-Fermacavo-Elettricista-Stringicavo/dp/B074LSPSQS/ref=sr_1_2_sspa?s=tools&ie=UTF8&qid=1551278462&sr=1-2-spons&keywords=fascette+elettricista&psc=1) | [link]() | [link]() |
+| passacavi adesivi | o ganci adesivi per le fascette | [link](https://www.amazon.it/AGPTEK-Regolabile-Passacavi-Autoadesivo-Plastico/dp/B07DQLHVJX/ref=sr_1_1_sspa?s=tools&ie=UTF8&qid=1551256951&sr=1-1-spons&keywords=passacavi+adesivi&psc=1) | [link]() | [link]() |
+| guaina passacavi |  | [link](https://www.amazon.it/chiusura-Lunghezza-adattabile-Poliestere-sicurezza/dp/B014T0EAGG/ref=sr_1_3?s=tools&ie=UTF8&qid=1551257063&sr=1-3&keywords=guaina+passacavi) | [link]() | [link]() |
 | pannello per connettori keystones | 4x2 | [link]() | [link]() | [link]() |
 | connettori keystones HDMI | x3 | [link]() | [link]() | [link]()|
 | cavi HDMI | x2 0,3m o 0,5m da autoswitch HDMI a keystone e x1 2m o 3m da keystone a TV | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) | [link](https://it.gearbest.com/cables-connectors/pp_1402660.html?wid=1433363&lkid=16646078) |
