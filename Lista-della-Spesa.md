@@ -36,25 +36,25 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 
 | Componente    | Descrizione   | Amazon | AliExpress | 
 | ------------- |---------------| -------| -----------|
-| Pulsanti | io ne ho usati 4 | [link](https://amzn.to/2VuJLft) | [link]() |
+| Pulsanti | io ne ho usati 4 | [link](https://amzn.to/2VuJLft) | [link](http://s.click.aliexpress.com/e/bn3fFGOH) |
 | connettori faston | 2 per pulsante, già comprati con kit di connettori per l'[Ambilight](#ambilight)| [link](https://amzn.to/2VvhFRe) | [link](http://s.click.aliexpress.com/e/bfbqHgYv) |
 | Squared female pins | già usato per l'[Ambilight](#ambilight) | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) |
 | Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link](https://amzn.to/2Vwf0XK) | [link](http://s.click.aliexpress.com/e/b7xOCH2p) |
 | guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link](https://amzn.to/2VuUR4f) | [link](http://s.click.aliexpress.com/e/cTtFU3yz) |
-| prolunga HDMI + USB |  | [link]https://amzn.to/2VxPVvd() | [link]() |
+| prolunga HDMI + USB |  | [link]https://amzn.to/2VxPVvd() | [link](http://s.click.aliexpress.com/e/bU0kq4nR) |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress |
 | ------------- |---------------| -------| -----------|
 | Ventola USB | io ho usato una ventola da 60mm, ma più o meno va bene qualsiasi dimensione | [link](https://amzn.to/2BP9yYu) | [link](http://s.click.aliexpress.com/e/bhNzEAeG) | |
-| dissipatori in alluminio | | [link]() | [link]() |
-| solder board | 28x06, già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() | 
-| transistor NPN | 2N2222A | [link]() | [link]() |
-| resistenza | da 1kOhm | [link]() | [link]() |
-| diodo | qualsiasi tipo, io ho usato il 1N4001 | [link]() | [link]() |
-| Squared female pins | già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() |[link]() |
-| Ribbon cable | già comprato in precedenza per l'[Ambilight](#ambilight)| [link]() | [link]() | 
-| guaina termorestringente | già comprato in precedenza per l'[Ambilight](#ambilight) | [link]() | [link]() |
+| dissipatori in alluminio | | [link](https://amzn.to/2XAyqwb) | [link](http://s.click.aliexpress.com/e/bRGpEEc1) |
+| solder board | 28x06, già comprato in precedenza per l'[Ambilight](#ambilight) | [link](https://amzn.to/2XxRRWI) | [link](http://s.click.aliexpress.com/e/bnvA3elL) | 
+| transistor NPN | 2N2222A | [link](https://amzn.to/2GSmDVb) | [link](http://s.click.aliexpress.com/e/cWkee1sz) |
+| resistenza | da 1kOhm (circa)| [link](https://amzn.to/2GVRnVe) | [link](http://s.click.aliexpress.com/e/8KAGl2h) |
+| diodo | qualsiasi tipo, io ho usato il 1N4001 | [link](https://amzn.to/2GTvYMh) | [link](http://s.click.aliexpress.com/e/crcMWcv3) |
+| Squared female pins | già comprato in precedenza per l'[Ambilight](#ambilight) |[link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) |
+| Ribbon cable | già comprato in precedenza per l'[Ambilight](#ambilight)| [link](https://amzn.to/2Vwf0XK) | [link](http://s.click.aliexpress.com/e/b7xOCH2p) |
+| guaina termorestringente | già comprato in precedenza per l'[Ambilight](#ambilight) | [link](https://amzn.to/2VuUR4f) | [link](http://s.click.aliexpress.com/e/cTtFU3yz) |
 
 ## Google Assitant
 Non necessita di hardware aggiuntivo
@@ -65,11 +65,11 @@ Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizz
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | 
 | ------------- |---------------| -------| -----------| 
-| Kit saldatore a stagno | Per saldare cavi, connettori, etc | [link]() | [link]() |
+| Kit saldatore a stagno | Per saldare cavi, connettori, etc | [link](https://amzn.to/2GUkoAv) | [link]() |
 | multimetro | per controllare il voltaggio emesso dalla PSU | [link](https://amzn.to/2NwhHpo) |  [link]() |
 | colla a caldo | per fissare i connettori ad angolo alla TV | [link](https://amzn.to/2BVtVDb) | [link]() |
 | phon/heatgun | per restringere la guaina termorestringente | | |  
-| spellacavi/crimpatrice/flush cutter/taglierino | per tagliare, spellare i cavi etc... | | |
+| spellacavi/crimpatrice/flush cutter/taglierino/pinze | per tagliare, spellare i cavi etc... | | |
 
 ## Opzionali
 questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
@@ -87,7 +87,6 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 | cavi ethernet | 0,5m da Raspberry a keystone e 1m (o superiore) da keystone a router/switch| [link]() | [link]() |
 | presa | con interruttore e fusibile | [link]() | [link]() |
 | cavo di alimentazione da PC | compatibile con la suddetta presa | [link]() | [link]() |
-| cavi | Fase, Neutro e Massa | [link]() | [link]() |
 | barrel jack | maschio, già comprato in precedenza per l'[Ambilight](#ambilight), e femmina | [link]() | [link]() |
 
 
