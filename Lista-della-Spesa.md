@@ -13,7 +13,7 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | connettore RCA | maschio-maschio | [link](https://amzn.to/2OD8yyQ) | [link](http://s.click.aliexpress.com/e/csljUap7) | 
 | convertitore HDMI to RCA | alimentato esternamente | [link](https://amzn.to/2CXGUqb) | [link](http://s.click.aliexpress.com/e/cZpAwMIl) |
 | Splitter HDMI | alimentato esternamente | [link](https://amzn.to/2CZIqYM) | [link](http://s.click.aliexpress.com/e/ctzk6RTx) |
-| Auto-switch HDMI |  | [link]() | [link](http://s.click.aliexpress.com/e/bMcumxA1) |
+| Auto-switch HDMI |  | [link](https://amzn.to/2Xxp6Jz) | [link](http://s.click.aliexpress.com/e/bMcumxA1) |
 | 3 cavi HDMI | lunghezze 0,3m, 0,5m o 1m, a seconda delle esigenze | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) |
 | prolunga per striscia LED | 2/3m circa | [link](https://amzn.to/2OF3eeJ) | [link](http://s.click.aliexpress.com/e/bM6I6nQh) | 
 | connettori ad angolo | a 4 pin. Non sono della misura corretta, serve comunque saldare | [link](https://amzn.to/2OFPaBp) | [link](http://s.click.aliexpress.com/e/bzyzT1Ih) |
@@ -65,10 +65,9 @@ Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizz
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | 
 | ------------- |---------------| -------| -----------| 
-| Kit saldatore a stagno | Per saldare cavi, connettori, etc | [link](https://amzn.to/2GUkoAv) | [link]() |
-| multimetro | per controllare il voltaggio emesso dalla PSU | [link](https://amzn.to/2NwhHpo) |  [link]() |
-| colla a caldo | per fissare i connettori ad angolo alla TV | [link](https://amzn.to/2BVtVDb) | [link]() |
-| phon/heatgun | per restringere la guaina termorestringente | | |  
+| Kit saldatore a stagno | Per saldare cavi, connettori, etc | [link](https://amzn.to/2GUkoAv) | |
+| colla a caldo | per fissare i connettori ad angolo alla TV | [link](https://amzn.to/2BVtVDb) | |
+| asciugacapelli/heatgun | per restringere la guaina termorestringente | | |  
 | spellacavi/crimpatrice/flush cutter/taglierino/pinze | per tagliare, spellare i cavi etc... | | |
 
 ## Opzionali
@@ -76,18 +75,19 @@ questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare
 
 | Componente    | Descrizione   | Amazon | AliExpress |
 | ------------- |---------------| -------| -----------| 
-| fascette da elettricista |  | [link](https://amzn.to/2Vqnlfu) | [link]() |
-| passacavi adesivi | o ganci adesivi per le fascette | [link](https://amzn.to/2XrzItp) | [link]() |
-| guaina passacavi |  | [link](https://amzn.to/2EbwuBm) | [link]() |
-| pannello per connettori keystones | 4x2 | [link]() | [link]() |
-| connettori keystones HDMI | x3 | [link]() | [link]() |
+| fascette da elettricista |  | [link](https://amzn.to/2Vqnlfu) | [link](http://s.click.aliexpress.com/e/co6LGnYd) |
+| passacavi adesivi | o ganci adesivi per le fascette | [link](https://amzn.to/2XrzItp) | [link](http://s.click.aliexpress.com/e/b0C24ey1) |
+| guaina passacavi |  | [link](https://amzn.to/2EbwuBm) | [link](http://s.click.aliexpress.com/e/bQbvCHZn) |
+| pannello per connettori keystones | 4x2 | | [link](http://s.click.aliexpress.com/e/8WfpdhX) |
+| connettori keystones HDMI | x3 |  | [link](http://s.click.aliexpress.com/e/bIyQ8nep) |
 | cavi HDMI | x2 0,3m o 0,5m da autoswitch HDMI a keystone e x1 2m o 3m da keystone a TV | [link](https://amzn.to/2NTUxYn) | [link](http://s.click.aliexpress.com/e/5x8Zn8d) |
-| connettori keystones USB | x2, uno per trasferimento dati, l'altro usato come caricabatterie | [link]() | [link]() | 
-| connettore keystone ethernet |  | [link]() | [link]() |
-| cavi ethernet | 0,5m da Raspberry a keystone e 1m (o superiore) da keystone a router/switch| [link]() | [link]() |
-| presa | con interruttore e fusibile | [link]() | [link]() |
-| cavo di alimentazione da PC | compatibile con la suddetta presa | [link]() | [link]() |
-| barrel jack | maschio, già comprato in precedenza per l'[Ambilight](#ambilight), e femmina | [link]() | [link]() |
+| connettori keystones USB |per trasferimento dati | | [link](http://s.click.aliexpress.com/e/cXeHnmGt) | 
+| connettori keystones USB |da usare solo per ricarica | | [link](http://s.click.aliexpress.com/e/yruXbxb) | 
+| connettore keystone ethernet |  | | [link](http://s.click.aliexpress.com/e/ceyQOtdJ) |
+| cavi ethernet | CAT5e o superiore, 0,5m o superiore da Raspberry a keystone e 1m (o superiore) da keystone a router/switch. Io ne avevo alcuni a casa| [link](https://amzn.to/2XtwWUF) | [link](http://s.click.aliexpress.com/e/chVX16kZ) |
+| presa | con interruttore e fusibile | | [link](http://s.click.aliexpress.com/e/cEKGEGBn) |
+| cavo di alimentazione da PC | compatibile con la suddetta presa. Io ne avevo uno a casa | [link](https://amzn.to/2VwdPY1) | |
+| barrel jack | maschio, già comprato in precedenza per l'[Ambilight](#ambilight), e femmina | [link](https://amzn.to/2TeREt3) | [link](http://s.click.aliexpress.com/e/bEKGOEsv) |
 
 
 :arrow_forward: [Costruzione](Costruzione)
