@@ -36,12 +36,12 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 
 | Componente    | Descrizione   | Amazon | AliExpress | 
 | ------------- |---------------| -------| -----------|
-| Pulsanti | io ne ho usati 4 | [link]() | [link]() |
-| connettori faston | 2 per pulsante, già comprati con kit di connettori per l'[Ambilight](#ambilight)| [link]() | [link]() |
-| Squared female pins | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() |
-| Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link]() | [link]() |
-| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link]() | [link]() |
-| prolunga HDMI + USB |  | [link]() | [link]() |
+| Pulsanti | io ne ho usati 4 | [link](https://amzn.to/2VuJLft) | [link]() |
+| connettori faston | 2 per pulsante, già comprati con kit di connettori per l'[Ambilight](#ambilight)| [link](https://amzn.to/2VvhFRe) | [link](http://s.click.aliexpress.com/e/bfbqHgYv) |
+| Squared female pins | già usato per l'[Ambilight](#ambilight) | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) |
+| Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link](https://amzn.to/2Vwf0XK) | [link](http://s.click.aliexpress.com/e/b7xOCH2p) |
+| guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link](https://amzn.to/2VuUR4f) | [link](http://s.click.aliexpress.com/e/cTtFU3yz) |
+| prolunga HDMI + USB |  | [link]https://amzn.to/2VxPVvd() | [link]() |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress |
@@ -69,7 +69,8 @@ Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizz
 | multimetro | per controllare il voltaggio emesso dalla PSU | [link](https://amzn.to/2NwhHpo) |  [link]() |
 | colla a caldo | per fissare i connettori ad angolo alla TV | [link](https://amzn.to/2BVtVDb) | [link]() |
 | phon/heatgun | per restringere la guaina termorestringente | | |  
-| spellacavi/flush cutter/taglierino | per tagliare e spellare i cavi | | |
+| spellacavi/crimpatrice/flush cutter/taglierino | per tagliare, spellare i cavi etc... | | |
+
 ## Opzionali
 questi componenti sono opzionali. Non hanno alcuna funzione se non di migliorare la parte estetica del progetto
 
