@@ -41,7 +41,7 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 | Squared female pins | già usato per l'[Ambilight](#ambilight) | [link](https://amzn.to/2NSgwiE) | [link](http://s.click.aliexpress.com/e/bx4sAcSV) |
 | Ribbon cable | già usato per l'[Ambilight](#ambilight)| [link](https://amzn.to/2Vwf0XK) | [link](http://s.click.aliexpress.com/e/b7xOCH2p) |
 | guaina termorestringente | già usato per l'[Ambilight](#ambilight) | [link](https://amzn.to/2VuUR4f) | [link](http://s.click.aliexpress.com/e/cTtFU3yz) |
-| prolunga HDMI + USB |  | [link]https://amzn.to/2VxPVvd() | [link](http://s.click.aliexpress.com/e/bU0kq4nR) |
+| prolunga HDMI + USB |  | [link](https://amzn.to/2VxPVvd) | [link](http://s.click.aliexpress.com/e/bU0kq4nR) |
 
 ## Ventola
 | Componente    | Descrizione   | Amazon | AliExpress |
@@ -60,7 +60,7 @@ La pulsantiera puoi stamparla in 3D, ecco [i file .stl](https://github.com/JFtec
 Non necessita di hardware aggiuntivo
 
 ## Android come telecomando
-Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizzo di un tablet dedicato, ad esempio [questo]()
+Un qualsiasi dispositivo con Android Jelly Bean o superiore. Consiglio l'utilizzo di un tablet dedicato.
 
 ## Strumenti
 | Componente    | Descrizione   | Amazon | AliExpress | 
