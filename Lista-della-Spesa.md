@@ -7,7 +7,7 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | Raspberry Pi 3B/3B+ | anche 2B è ok | [link](https://amzn.to/2yRubB0) | | [link](https://it.gearbest.com/raspberry-pi/pp_009529452162.html?wid=1433363&lkid=16642784) |
 | microSD card | Class 10 o superiore, 16GB o superiore | [link](https://amzn.to/2Al9nnj) |  | |
 | 5V power supply | 20A o 30A, a seconda della quantità di LEDs utilizzati | [link](https://amzn.to/2NTg5EF) | [link](http://s.click.aliexpress.com/e/cCZg4G3r) | |
-| cavo microUSB | per alimentare il Raspberry |  |  |  |
+| cavo microUSB | per alimentare il Raspberry | [link](https://amzn.to/2GTIE5Y) |  |  |
 | hub USB alimentato esternamente | a 5V | [link](https://amzn.to/2S5WlRG) | | |
 | USB video grabber | chipset UTV007 | [link](https://amzn.to/2S5DUMQ) | [link](http://s.click.aliexpress.com/e/bs5iVrPF) | [link](https://it.gearbest.com/networking-communication/pp_47338.html?wid=1433363&lkid=16643208) |
 | connettore RCA | maschio-maschio | [link](https://amzn.to/2OD8yyQ) | [link](http://s.click.aliexpress.com/e/csljUap7) | |
