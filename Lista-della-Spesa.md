@@ -28,7 +28,7 @@ Quelsta è la lista dei componenti che ho utilizzato per la costruzione dell'**U
 | cavi | rosso e nero, 20AWG circa | [link](https://amzn.to/2VxSXQo) | [link](http://s.click.aliexpress.com/e/qNrWBm1) |
 | Ribbon cable | | [link](https://amzn.to/2Vwf0XK) | [link](http://s.click.aliexpress.com/e/b7xOCH2p) |
 | guaina termorestringente | | [link](https://amzn.to/2VuUR4f) | [link](http://s.click.aliexpress.com/e/cTtFU3yz) |
-| cavo di alimentazione con spina | Live Neutro e Terra, 220V (Italia). Consiglio di rimediarlo da apparecchiature elettroniche non funzionanti | [link](https://amzn.to/2C2wqUr)| |
+| cavo di alimentazione e spina | Live, Neutro e Terra, 220V (Italia). Consiglio di rimediarlo da apparecchiature elettroniche non funzionanti | [link](https://amzn.to/2C2wqUr)| |
 | kit di connettori | spade, faston, etc... L'utilizzo di una crimpatrice può rendere meno faticoso il lavoro| [link](https://amzn.to/2VvhFRe) | [link](http://s.click.aliexpress.com/e/bfbqHgYv) |
 
 ## Pulsanti
