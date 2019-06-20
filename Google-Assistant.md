@@ -12,7 +12,8 @@ Successivamente da <https://io.adafruit.com/> saranno necessari:
 ## IFTTT
 è necessario anche un account su <https://ifttt.com>. IFTTT verrà utilizzato come interfaccia tra Google Assistant e Adafruit IO in qualità di publisher. Una volta collegato IFTTT ai due suddetti servizi, questi sono gli applets necessari:
 
-_screenshots_
+_screenshot_
+![IFTTT JFtech applets](https://imgur.com/JanpBii)
 
 ## Yandex
  Se si usa la lingua inglese per comunicare con l'Assistente Google OPPURE non si desidera applicare colori tramite l'Assistente vocale è possibile saltare questo passaggio. Altrimenti per poter applicare un colore bisogna tradurre il nome del colore dalla lingua di partenza all'inglese. Per fare ciò è necessaria una API key da <https://translate.yandex.com/developers/keys>
